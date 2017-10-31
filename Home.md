@@ -49,7 +49,7 @@ http://localhost:3000/api/books
 
 使用示例
 
-![](https://wscj.github.io/files/postman1.jpg)
+![](https://github.com/wscj/static-resource/blob/master/images/post.png)
 
 ## PUT `/books/:id`
 
